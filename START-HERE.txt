@@ -1,0 +1,13 @@
+NEEDONLY AI  |  Offline demo
+Extract all files and double-click Start-NeedOnly.html.
+The browser opens the demo with synthetic registrations.
+No setup, account, API key or server is required.
+
+For your recording, follow DEMO.md. Try the CSVs in examples.
+README.md covers the design, limitations, code and tests.
+The dist folder contains the site and editable source. tests and tools are for developers.
+The standalone file is a bundled copy. After editing site code, open dist/index.html.
+
+Important for the hackathon
+Treat this version as a prior prototype. Verify whether the organisers allow earlier work before submitting.
+Keep real registration files private. A public project should contain only synthetic examples.
